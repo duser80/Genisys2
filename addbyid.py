@@ -1,3 +1,4 @@
+import utils.session
 from telethon.sync import TelegramClient
 from telethon.tl.types import InputPeerChannel, InputPeerUser
 from telethon.errors.rpcerrorlist import PeerFloodError, UserPrivacyRestrictedError
